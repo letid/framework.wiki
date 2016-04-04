@@ -1,8 +1,6 @@
-Getting Started
-===============
-
-You probably wanted to skip *Getting Started* as we focus on basic initiate PHP Composer Package.
-However you may wanted to know **letid/framework** should be add and require in composer.json.
+# Getting Started
+You probably wanted to skip *Getting Started* as we focus on the basic initiation of Composer Package.
+However, you may wanted to noticed that **letid/framework** should be add and require in composer.json.
 ```
 "require": {
     "letid/framework": "dev-master"
@@ -68,4 +66,4 @@ In come cases we may wanted to rename the *vendor* folder. To do so we just need
     "vendor-dir": "vendor"
 }
 ```
-Finally we are done initiating composer package with it's dependencies. Now it's the time to Setup our Application.
+Finally we are done initiating composer package with it's dependencies. Now it's the time to [Setup](docs/setup.md) our Application.
