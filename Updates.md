@@ -1,5 +1,3 @@
-# :seedling: Update
----
 ## :triangular_flag_on_post:1.0.5
 
 - Added

@@ -1,4 +1,3 @@
-# Configuration
 It's time to work with our Application. According to our [Getting started](docs/gettingstarted.md) and [Setup](docs/setup.md), we now having
 
     composer.json

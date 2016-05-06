@@ -1,5 +1,3 @@
-# :collision: Todo
----
 ## [Database](queries.md)
 - Available
     - [x] MySQLi

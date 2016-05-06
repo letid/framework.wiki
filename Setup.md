@@ -1,5 +1,4 @@
-# Setup
-Once we done [initiating](docs/gettingstarted.md) our composer package, we need to [setup](docs/setup.md) and [configurate](docs/configuration.md)  our application. In this *setup* we will learn *Letid* folders and file(Namespace) structure.
+Once we done [initiating](Getting-started) our composer package, we need to [setup](Setup) and [configurate](Configuration) our application. In this *setup* we will learn *Letid* folders and file(Namespace) structure.
 Before we begin, we need 3 folders under our working directory..
 
 1. Public (web directories/public)
