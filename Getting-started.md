@@ -61,8 +61,10 @@ Again in our working directory, there is a folder called *vendor* was created. T
 ## How do we rename *vendor* folder?
 In come cases we may wanted to rename the *vendor* folder. To do so we just need to add the following lines in *composer.json* and replace the vendor-dir's value with desire folder name.
 ```
+...
 "config": {
     "vendor-dir": "vendor"
 }
+...
 ```
-Finally we are done initiating composer package with it's dependencies. Now it's the time to [Setup](setup.md) our Application.
+Finally we are done initiating composer package with it's dependencies. Now it's the time to [setup](Setup) our Application.

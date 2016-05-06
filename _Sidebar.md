@@ -1,7 +1,7 @@
 - [Main](Home)
 - [Getting started](Getting-started)
-- [Configuration](Configuration)
 - [Setup](Setup)
+- [Configuration](Configuration)
 
 ---
 
