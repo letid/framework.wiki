@@ -1,4 +1,4 @@
-It's time to work with our Application. According to our [Getting started](docs/gettingstarted.md) and [Setup](docs/setup.md), we now having
+It's time to work with our Application. According to our [Getting started](Getting-started) and [Setup](Setup), we now having
 
     composer.json
     composer.lock

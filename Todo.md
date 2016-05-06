@@ -1,4 +1,4 @@
-## [Database](queries.md)
+## [Database](Queries)
 - Available
     - [x] MySQLi
     - [ ] MySQLite
@@ -32,7 +32,7 @@
     - [x] `->limit()`
     - [x] `->offset()`
 
-## [Form](form.md)
+## [Form](Form)
 `Form::name()->setting()->response()`
 - Name :wavy_dash:
 - Setting :wavy_dash:
@@ -51,19 +51,19 @@
 - Initiation
     - [ ] Manager need to be improved
 
-## [Template](template.md)
+## [Template](Template)
 `$this->template()`
 - Method :wavy_dash:
     - [x] `->template()`
 
-## [Html](html.md)
+## [Html](Html)
 `$this->html()`
 - Method :wavy_dash:
     - [x] `->html()`
         - available in both `Request\Html` and `$this->html()`
     - [ ] `new html(tag:string, text:string, attr:array)`
 
-## [Menu](menu.md)
+## [Menu](Menu)
 `$this->menu()`
 - Method
     - [x] `->menu()`

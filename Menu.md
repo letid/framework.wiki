@@ -1,6 +1,5 @@
-# Menu
+`$this->menu();`
 
-$this->menu();
 ```php
 <?php
 /*

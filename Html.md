@@ -1,4 +1,3 @@
-# Html
 Generate HTML tags
 ```
 /*

@@ -24,4 +24,4 @@ or add require section in your composer.json.
 - Database queries (since 1.0.1)
 
 ## License
-For [MIT License](LICENSE) information.
+For [MIT License](/LICENSE) information.

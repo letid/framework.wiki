@@ -1,5 +1,3 @@
-# Template
-
 Page method can return array or string...
 Of the given array value is array, then the key is expected to a template file
 ```php

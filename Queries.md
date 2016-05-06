@@ -1,5 +1,3 @@
-# Queries
-
 MySQL Queries
 
 uniqid(); NOW(); date('Y-m-d G:i:s');

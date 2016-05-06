@@ -1,5 +1,5 @@
 You probably wanted to skip *Getting Started* as we focus on the basic initiation of Composer Package.
-However, you may wanted to noticed that **letid/framework** should be add and require in composer.json.
+However, you may wanted to noticed that `letid/framework` should be add and require in composer.json.
 ```
 "require": {
     "letid/framework": "dev-master"

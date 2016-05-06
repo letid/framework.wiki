@@ -1,6 +1,4 @@
-# Form
----
-See [updates](updates.md) and [todo](todo.md)...
+See [updates](Updates) and [todo](Todo)...
 
 ```html
 <!-- register.html -->
