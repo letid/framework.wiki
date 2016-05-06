@@ -29,4 +29,4 @@ For [MIT License][license] information.
 [Wiki]: Home
 [getcomposer]: http://getcomposer.org/download/
 [packagist]: https://packagist.org
-[license]: ../LICENSE
+[license]: ../blob/master/LICENSE

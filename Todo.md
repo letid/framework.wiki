@@ -42,6 +42,9 @@
     - [ ] `->select()`
     - [ ] `->update()`
     - [ ] `->delete()`
+    - [ ] `->login()`
+    - [ ] `->register()`
+    - [ ] `->profile()`
 
 
 ## Language
