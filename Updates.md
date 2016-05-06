@@ -1,7 +1,5 @@
 ## :triangular_flag_on_post:1.0.5
 
-- Added
-    -
 - Changed
     - structure
     - Validate (Id->Meta)
@@ -12,9 +10,9 @@
 - Removed
     - Validate->protocal
 
->:date: ?
+>:date: 05.06.16.11.06
 
->:pushpin: ?
+>:pushpin: Queries & Form improved!
 
 ## :triangular_flag_on_post:1.0.4
 - Added
