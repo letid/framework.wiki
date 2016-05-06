@@ -2,26 +2,36 @@
 
 Letid is a simple oriented PHP framework and flexible configuration that allow developer to deploy multiply applications simultaneously. Yes, it's PHP Composer based, and using packages are up-to-you! Letid has a very minimum requirement and aim to provided as light as possible.
 
-## Installation
+## Composer
 The preferred way to install Letid is through [PHP Composer][getcomposer]. Require `letid/framework` by doing one of the following:
-```
-php composer.phar require --prefer-dist letid/framework
-```
-or add require section in your composer.json.
-```
-"letid/framework": "dev-master"
-```
-## Usage described detail of...
-- Getting Started
-- Setup
-- Configuration
-- Available Methods
 
-## Available
-- Menu (since 1.0.2)
+`php composer.phar require --prefer-dist letid/framework`
+
+or add require section in your composer.json.
+
+`"letid/framework": "dev-master"`
+
+## Usage described detail of...
+- [Getting Started](Getting-started)
+- [Setup](Setup)
+- [Configuration](Configuration)
+
+## Features
+- [Html](Html) (since 1.0.1)
+- Database (since 1.0.1)
+- Default Template (since 1.0.1)
+- [Menu](Menu) (since 1.0.2)
+- [Template](Template) (since 1.0.2)
+- [Database Queries](Queries) (since 1.0.3)
 - Language (since 1.0.3)
-- Template (since 1.0.2)
-- Database queries (since 1.0.1)
+- Authorization  (since 1.0.3)
+- Validate  (since 1.0.3)
+- Utilities (since 1.0.3)
+- [Form](Form) (since 1.0.4)
+
+## Note
+- [Updates](Updates)
+- [Todo](Todo)
 
 ## License
 For [MIT License][license] information.

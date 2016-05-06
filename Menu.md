@@ -31,34 +31,41 @@ class home extends \App\Page
     );
 
 ## Template
-    <header>
-        <div>{menu_page}</div>
-        <div>{menu_user}</div>
-    </header>
-
+```html
+<header>
+    <div>{menu_page}</div>
+    <div>{menu_user}</div>
+</header>
+```
 ## Print
-    <header>
-        <div>
-            <ol class="menu page">
-                <li class="home active"><a href="/home">Home</a></li>
-                <li class="music hasChild"><a href="/music">Music</a>
-                    <ol class="menu">
-                        <li class="album"><a href="/music/album">Album</a></li>
-                        <li class="artist"><a href="/music/artist">Artist</a></li>
-                    </ol>
-                </li>
-            </ol>
-        </div>
-        <div>
-            <ol class="menu user">
-                <li class="login"><a href="/login">Login</a></li>
-                <li class="forgot-password"><a href="/forgot-password">Forgot password</a></li>
-                <li class="register"><a href="/register">Register</a></li>
-            </ol>
-        </div>
-    </header>
-
+```html
+<header>
+    <div>
+        <ol class="menu page">
+            <li class="home active"><a href="/home">Home</a></li>
+            <li class="music hasChild"><a href="/music">Music</a>
+                <ol class="menu">
+                    <li class="album"><a href="/music/album">Album</a></li>
+                    <li class="artist"><a href="/music/artist">Artist</a></li>
+                </ol>
+            </li>
+        </ol>
+    </div>
+    <div>
+        <ol class="menu user">
+            <li class="login"><a href="/login">Login</a></li>
+            <li class="forgot-password"><a href="/forgot-password">Forgot password</a></li>
+            <li class="register"><a href="/register">Register</a></li>
+        </ol>
+    </div>
+</header>
+```
 ## Page
+```php
+<?php
+namespace App;
+class Application extends \Letid\Http\Request
+{
     protected $page = array(
         'home'=>array(
             'Class'=>'home',
@@ -67,7 +74,6 @@ class home extends \App\Page
         ),
         'music'=>array(
             'Class'=>'music',
-            'Auth'=>array('age'=>30),
             'album'=>array(
                 'Method'=>'album'
             ),
@@ -79,8 +85,7 @@ class home extends \App\Page
             'Class'=>'user',
             'Method'=>'login',
             'Menu'=>'Login',
-            'Type'=>'user',
-            'Auth'=>array('age'=>12)
+            'Type'=>'user'
         ),
         'forgot-password'=>array(
             'Class'=>'user',
@@ -95,3 +100,5 @@ class home extends \App\Page
             'Type'=>'user'
         )
     );
+}
+```
