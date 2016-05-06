@@ -126,7 +126,7 @@ class user extends \App\Page
             )
         );
     }
-    public function arguments_as_array($first, $second, $third, $value,$name)
+    public function arguments_as_array($first, $second, $third, $value, $name)
     {
         return 'true or false';
     }
@@ -134,11 +134,11 @@ class user extends \App\Page
     {
         return 'true or false';
     }
-    public function arguments_empty($value,$name)
+    public function arguments_empty($value, $name)
     {
         return 'true or false';
     }
-    public function let_modify_password($value,$name)
+    public function let_modify_password($value, $name)
     {
         return sha1($value);
     }

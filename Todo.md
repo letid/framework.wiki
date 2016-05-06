@@ -51,6 +51,7 @@
 `$this->lang()`
 - Method :wavy_dash:
     - [x] `->lang()`
+    - [ ] `->lang_menu()`
 - Initiation
     - [ ] Manager need to be improved
 

@@ -1,13 +1,48 @@
-Generate HTML tags
+```php
+<?php
+$this->html(
+    array(
+    	'div'=>array(
+    		'text'=>'Message goes here',
+    		'attr'=>array(
+    			'class'=>'current'
+    		)
+    	)
+    )
+);
 ```
-/*
-$this->html('tag:string','text:string', 'attr:array')
-$this->HtmlEngine('tag:string','text:string', 'attr:array')
-$this->HtmlEngine('div','Space problem');
-$this->HtmlEngine('span','Ok',array('class'=>'testing'));
-$this->HtmlEngine('hr');
-array('<tag attr/>','<tag attr>text</tag>','text') ---> '/\w+/'
-*/
+```html
+<div class="current">Message goes here</div>
+```
+```php
+<?php
+$this->html(
+    array(
+    	'div'=>array(
+    		'text'=>array(
+    			'a'=>array(
+    				'text'=>array(
+    					'span'=>'isSpan', 'em'=>'isEm'
+    				),
+    				'attr'=>array(
+    					'href'=>'#'
+    				)
+    			)
+    		),
+    		'attr'=>array(
+    			'class'=>'current'
+    		)
+    	)
+    )
+);
+```
+```html
+<div class="current">
+    <a href="#">
+        <span>isSpan</span>
+        <em>isEm</em>
+    </a>
+</div>
 ```
 ```php
 <?php
@@ -41,36 +76,12 @@ $this->html(
     )
 );
 ```
-```php
-<?php
-$this->html(
-    array(
-    	'div'=>array(
-    		'text'=>array(
-    			'a'=>array(
-    				'text'=>array(
-    					'span'=>'isSpan', 'em'=>'isEm'
-    				),
-    				'attr'=>array(
-    					'href'=>'#'
-    				)
-    			)
-    		),
-    		'attr'=>array(
-    			'class'=>'current'
-    		)
-    	)
-    )
-);
-
-$this->html(
-    array(
-    	'div'=>array(
-    		'text'=>'Message goes here',
-    		'attr'=>array(
-    			'class'=>'current'
-    		)
-    	)
-    )
-);
+```html
+<ol class="currentClass">
+    <li class="firstClass">
+        <strong>isStrong</strong>
+        <em>isEm</em>
+    </li>
+    <li class="secondClass">Second</li>
+</ol>
 ```

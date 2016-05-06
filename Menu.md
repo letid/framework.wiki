@@ -1,21 +1,97 @@
 `$this->menu();`
-
 ```php
 <?php
-/*
-navigator -> EMPTY OR NOT DEFINED, it's NULL
-Auth=>array('user'=>'member','age'=>18,'country'=>'NO','ethnic'=>'zomi','level'=>'1','id'=>'1','code'=>'454345MJ')
-Auth->user=>all,visitor,member,manager,administrator
-
-        'Auth'=>array(
-            'title'=>array('1'=>array()),
-            'age'=>18,
-            'age'=>array('30','operator'=>'>='),
-            'country'=>array('NO'),
-            'ethnic'=>array('zomi'),
-            'level'=>array('1'),
-            'id'=>array('1'),
-            'code'=>array('KDHIE3454')
-        )
-*/
+namespace App\Pages;
+class home extends \App\Page
+{
+    public function __construct()
+    {
+        /*
+        constructor
+        */
+    }
+    public function home()
+    {
+        $this->menu();
+    }
+}
 ```
+## Option
+    $this->menu(
+        array(
+            'varName'=>'menu',
+            'menu'=>'ol',
+            'menuClass'=>'menu',
+            'list'=>'li',
+            'suffixChild'=>'Child',
+            'activeClass'=>'active',
+            'hasChild'=>'hasChild',
+            'type'=>'page'
+        )
+    );
+
+## Template
+    <header>
+        <div>{menu_page}</div>
+        <div>{menu_user}</div>
+    </header>
+
+## Print
+    <header>
+        <div>
+            <ol class="menu page">
+                <li class="home active"><a href="/home">Home</a></li>
+                <li class="music hasChild"><a href="/music">Music</a>
+                    <ol class="menu">
+                        <li class="album"><a href="/music/album">Album</a></li>
+                        <li class="artist"><a href="/music/artist">Artist</a></li>
+                    </ol>
+                </li>
+            </ol>
+        </div>
+        <div>
+            <ol class="menu user">
+                <li class="login"><a href="/login">Login</a></li>
+                <li class="forgot-password"><a href="/forgot-password">Forgot password</a></li>
+                <li class="register"><a href="/register">Register</a></li>
+            </ol>
+        </div>
+    </header>
+
+## Page
+    protected $page = array(
+        'home'=>array(
+            'Class'=>'home',
+            'Method'=>'home',
+            'Menu'=>'Home'
+        ),
+        'music'=>array(
+            'Class'=>'music',
+            'Auth'=>array('age'=>30),
+            'album'=>array(
+                'Method'=>'album'
+            ),
+            'artist'=>array(
+                'Method'=>'artist'
+            )
+        ),
+        'login'=>array(
+            'Class'=>'user',
+            'Method'=>'login',
+            'Menu'=>'Login',
+            'Type'=>'user',
+            'Auth'=>array('age'=>12)
+        ),
+        'forgot-password'=>array(
+            'Class'=>'user',
+            'Method'=>'forgotPassword',
+            'Menu'=>'Forgot password',
+            'Type'=>'user'
+        ),
+        'register'=>array(
+            'Class'=>'user',
+            'Method'=>'register',
+            'Menu'=>'Register',
+            'Type'=>'user'
+        )
+    );
