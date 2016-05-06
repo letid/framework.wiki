@@ -3,4 +3,5 @@ Welcome to the framework wiki!
 
 Done
 
-[Html](html.md)
+[Html](Html.md)
+[Menu](Menu)
