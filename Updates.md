@@ -85,26 +85,3 @@
 >:date: 29.02.16.08.59
 
 >:pushpin: Yes its ready to deploy, Database, Template and other Methods are working as expected...
-
----
->> emoji **icon indicate**
-
-> Date/Time :date:
-
-> Callable child Method :wavy_dash:
-
-> Core :dizzy:
-
-> Todo :collision:
-
-> Need to be improved/fixed :hammer:
-
-> Stop :zzz:
-
-> New :bulb:
-
-> Note :pushpin:
-
-> Updated/Improved/Fixed :seedling:
-
-> Version/Target :triangular_flag_on_post:
