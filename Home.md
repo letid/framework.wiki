@@ -5,11 +5,11 @@ Letid is a simple oriented PHP framework and flexible configuration that allow d
 ## Composer
 The preferred way to install Letid is through [PHP Composer][getcomposer]. Require `letid/framework` by doing one of the following:
 
-`php composer.phar require --prefer-dist letid/framework`
+    php composer.phar require --prefer-dist letid/framework
 
 or add require section in your composer.json.
 
-`"letid/framework": "dev-master"`
+    "letid/framework": "dev-master"
 
 ## Usage described detail of...
 - [Getting Started](Getting-started)

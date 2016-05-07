@@ -1,6 +1,3 @@
-MySQL Queries
-
-uniqid(); NOW(); date('Y-m-d G:i:s');
 ```php
 <?php
 namespace App\Pages;
@@ -150,12 +147,23 @@ Database::query("SELECT SQL_CALC_FOUND_ROWS id
         FROM tableName
             WHERE username LIKE 'K%'
                 LIMIT 3, 1;")->execute()->rowsTotal();
-Database::select(*)
+Database::select('id')
     ->rowsCalc()
+    ->from('tableName')
+    ->where('username','K%')
+    ->limit(3,1)
+    ->execute()
+    ->rowsTotal();
+Database::select('id')
+    ->rowsCalc()
+    ->from('tableName')
+    ->where('username','LIKE','K%')
+    ->limit(3)
+    ->offset(1)
     ->execute()
     ->rowsTotal();
 ```
-> in order to get rowsTotal() -> SQL_CALC_FOUND_ROWS in query or rowsCalc() in select() needed to provide.
+>:pushpin: in order to get rowsTotal() -> SQL_CALC_FOUND_ROWS in query or rowsCalc() in select() needed to provide.
 
 ## where()
 ```php
@@ -182,7 +190,7 @@ where(
 )
 // WHERE id = '1' AND (a1 LIKE '1%' AND a2 LIKE '1%' a3 > '1')
 ```
-> AND is auto added;
+>:pushpin: AND is auto added;
 
 ```php
 <?php
@@ -203,6 +211,5 @@ where(
 )
 // WHERE (a > '1' OR b LIKE 'n%') OR (c = '1' OR d = '1') AND e = '1';
 ```
-### NOTE
 
-> Note: in order to work 'rowsTotal()' -> 'SQL_CALC_FOUND_ROWS' must be add in select query. uniqid(); NOW(); date('Y-m-d G:i:s');
+>:pushpin: uniqid(); NOW(); date('Y-m-d G:i:s');

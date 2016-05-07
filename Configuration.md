@@ -9,12 +9,11 @@ It's time to work with our Application. According to our [Getting started](Getti
 
 in our working directory. Let's assume that we have a domain call *www.example.com* for live and we will be coding/deploying in *localhost*. It's also the time to decide what's the namespace we would like to use in our project, but for this configuration we will use `App` for our namespace.
 
-1. Create a new PHP file `config\Route.php` and add the following code.
+# Create a new PHP file `config\Route.php` and add the following code.
 ```php
 <?php
 namespace App;
-use Letid\Http;
-class Route extends Http\Request
+class Route extends \Letid\Http\Request
 {
     /*
         $host: Application (folder) => hostname (regex without slashs)
@@ -42,7 +41,7 @@ class Route extends Http\Request
 }
 ```
 
-2. Create a new PHP file `public\index.php` and add the following code.
+# Create a new PHP file `public\index.php` and add the following code.
 ```php
 <?php
 /*
@@ -66,16 +65,21 @@ $Application->Initiate();
 */
 $Application->Response();
 ```
-> *Note:* Most apache/nginx or other server that served PHP will use index.php for default document by default. If the server you are working with has different configuration, you have to follow it.
+>:pushpin: Most apache/nginx or other server that served PHP will use index.php for default document by default. If the server you are working with has different configuration, you have to follow it.
 
-3. Now, we need to tell *Composer* to autoload our configuration directory `config` by adding the following code to *composer.json*
-```
-"autoload": {
-    "psr-0": {
-        "App": "config/"
+# Now, we need to tell *Composer* to autoload our configuration directory `config` by adding the following code to *composer.json*
+
+    ...
+    "autoload": {
+        "psr-0": {
+            "App": "config/"
+        }
     }
-}
-```
-That's it for the basic and primary configuration. We now have to give a command in terminal/command prompt to generate our configuration `composer dump-autoload -o`.
-Finally browse your application `http://localhost/`, if you see an error page that saying **Invalid configuration** you are on the path to success creating your application with *Letid*. *Invalid configuration* dedicate that there is no application exists in `app` directory!
-> *Note:* We assume that you have installed Composer and the server pointed to public directory that we've just created.
+    ...
+
+That's it for the basic and primary configuration. We now have to give a command in terminal/command prompt to generate our configuration
+
+    composer dump-autoload -o
+
+Finally browse your application `http://localhost/`, if you see an error page that saying **Invalid configuration** you are on the right path of creating your application with *Letid*. *Invalid configuration* dedicate that there is no application exists in `app` directory!
+>:pushpin: We assume that you have installed Composer and the server pointed to public directory that we've just created.
