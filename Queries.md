@@ -169,13 +169,17 @@ Database::select('id')
 ```php
 <?php
 where(
-    'id','1%'
+    'id','1'
 )
 // SAME
 where(
-    array('id','1%')
+    array('id','1')
 )
-// WHERE id LIKE '1%'
+// or
+where(
+    array('id'=>'1')
+)
+// WHERE id = '1'
 ```
 #### advanced features using (OR, AND)
 ```php
@@ -188,7 +192,7 @@ where(
         array('a3','>','1')
     )
 )
-// WHERE id = '1' AND (a1 LIKE '1%' AND a2 LIKE '1%' a3 > '1')
+// WHERE id = '1' AND (a1 LIKE '1%' AND a2 LIKE '1%' AND a3 > '1')
 ```
 >:pushpin: AND is auto added;
 

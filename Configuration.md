@@ -1,3 +1,7 @@
+App/Route -> Http/Request
+App/Application -> Http/Initiate
+App/Authorization -> Http/Terminal
+App/Page -> Http/Response
 It's time to work with our Application. According to our [Getting started](Getting-started) and [Setup](Setup), we now having
 
     composer.json

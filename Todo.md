@@ -1,3 +1,11 @@
+#TODO
+[x] language menu
+[x] logs and hit counter
+[x] forgot password
+[x] reset password
+[ ] form checkbox and radio button
+[ ] form readonly, disabled visibilities
+
 ## [Database](Queries)
 - Available
     - [x] MySQLi
@@ -22,33 +30,61 @@
     - [x] `delete()`
 
 - Callable :wavy_dash:
-    - [x] `->rowsCalc()`
-    - [x] `->from()`
-    - [x] `->where()`
-        - [x] features (OR,AND)
-            - speed improved
-    - [x] `->group_by()`
-    - [x] `->order_by()`
-    - [x] `->limit()`
-    - [x] `->offset()`
+    - [x] `rowsCalc()`
+    - [x] `from()`
+    - [x] `to()`
+    - [x] `where()`
+        - [x] Features (OR,AND) (Array, String)
+        - [x] Improved
+    - [x] `group_by()`
+    - [x] `order_by()`
+    - [x] `limit()`
+    - [x] `offset()`
+    - [x] `build()`
+    - [x] `execute()`
+
+- Builder
+    - [x] `build_select()`
+    - [x] `build_set()`
+    - [x] `build_values()`
+    - [x] `build_columns()`
+    - [x] `build_from()`
+    - [x] `build_where()`
+        - [x] Speed
+        - [x] Improved
+    - [x] `build_where_implode()`
+    - [x] `build_where_operator()`
+    - [x] `build_where_addslashes()`
+    - [ ] `build_insert_into()`
+    - [ ] `build_update()`
+    - [ ] `build_group_by()`
+    - [ ] `build_order_by_build()`
+    - [ ] `build_limit()`
+    - [ ] `build_offset()`
+    - [x] `build_insert()`
+    - [x] `build_update()`
+    - [x] `build_delete()`
 
 ## [Form](Form)
 `Form::name()->setting()->response()`
 - Name :wavy_dash:
 - Setting :wavy_dash:
+    - [x] `->basic`
+    - [ ] `->advanced`
 - Response :wavy_dash:
     - [x] `->response()`
     - [x] `->insert()`
     - [ ] `->select()`
-    - [ ] `->update()`
+    - [x] `->update()`
     - [ ] `->delete()`
-    - [ ] `->login()`
-    - [ ] `->register()`
+    - [x] `->signin()`
+    - [x] `->signup()`
+    - [x] `->signout()`
     - [ ] `->profile()`
 
 
 ## Language
-`$this->lang()`
+`$this->language()`
 - Method :wavy_dash:
     - [x] `->lang()`
     - [ ] `->lang_menu()`
@@ -79,9 +115,47 @@
     - [x] `->authorization()`
         - but need to improved
 
+## :dizzy: $this
+- [x] => __construct
+- [ ] => home
+- [x] => __set
+- [x] => __get
+- [x] => __call
+- [ ] => configuration
+- [ ] => content
+- [ ] => language
+- [ ] => array_sentence
+- [ ] => array_key_join_value
+- [ ] => error_get_last
+- [ ] => template
+
+## :dizzy: Service
+- [x] => Config
+- [x] => Cookie
+- [x] => Database
+- [x] => Template
+- [x] => Language
+- [ ] => Form
+- [x] => Html
+- [x] => Navigation
+- [x] => Timer
+- [x] => Validate
+
 ## :dizzy: Core!
 - [ ] Application is live or deploy!
+- [x] extending Environment
+- [ ] add verso->page wiki
 - [x] trait Initiate
-    - `self::$CoreVar` -> moved to `Config::` and object
+    - `self::$CoreVar` -> moved to `Application::` and object
+- [x] message for invalid database connection
 - [ ] None Class/Method exists
     - error message (disable InitiateError on live application)
+
+
+
+
+
+
+
+
+

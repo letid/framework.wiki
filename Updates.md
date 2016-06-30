@@ -1,5 +1,21 @@
-## :triangular_flag_on_post:1.0.5
+## :triangular_flag_on_post:1.0.6
+- Changed
+    - Core
+- Improved
+    - Structure
+    - Message
+    - Html
+    - Form (insert,update,delete)
+    - Database (where, delete, ;)
+    - Docs
+    - Environment
+    - Template (skiped replacing js,css),
 
+>:date: ?
+
+>:pushpin: Database & Form improved!
+
+## :triangular_flag_on_post:1.0.5
 - Changed
     - structure
     - Validate (Id->Meta)

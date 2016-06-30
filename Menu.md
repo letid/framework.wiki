@@ -19,7 +19,7 @@ class home extends \App\Page
 ## Option
     $this->menu(
         array(
-            'varName'=>'menu',
+            'varName'=>'menu_',
             'menu'=>'ol',
             'menuClass'=>'menu',
             'list'=>'li',
@@ -80,6 +80,11 @@ class Application extends \Letid\Http\Request
             'artist'=>array(
                 'Method'=>'artist'
             )
+        ),
+        'redirect'=>array(
+            'Menu'=>'Redirect',
+            'Link'=>'http://www.google.com',
+            'Type'=>false
         ),
         'login'=>array(
             'Class'=>'user',
