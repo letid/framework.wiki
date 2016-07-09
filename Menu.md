@@ -1,8 +1,8 @@
 `$this->menu();`
 ```php
 <?php
-namespace App\Pages;
-class home extends \App\Page
+namespace app\map;
+class home extends app\mapController
 {
     public function __construct()
     {

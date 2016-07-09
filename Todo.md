@@ -3,8 +3,20 @@
 [x] logs and hit counter
 [x] forgot password
 [x] reset password
-[ ] form checkbox and radio button
-[ ] form readonly, disabled visibilities
+[x] form select, checkbox and radio button
+[x] form readonly, disabled visibilities
+[x] API
+Support
+- Extension
+    - [x] verso
+    - [x] environment
+
+    - [x] validation
+    - [x] mail
+    - [x] authorization
+    - [x] form
+    - [ ] database
+    - [ ] configuration
 
 ## [Database](Queries)
 - Available

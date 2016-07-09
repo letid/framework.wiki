@@ -27,9 +27,9 @@ See [updates](Updates) and [todo](Todo)...
 ```
 ```php
 <?php
-namespace App\Pages;
+namespace app\map;
 use Letid\Request\Form;
-class user extends \App\Page
+class user extends app\mapController
 {
     public function __construct()
     {

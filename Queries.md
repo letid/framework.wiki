@@ -1,8 +1,8 @@
 ```php
 <?php
-namespace App\Pages;
+namespace app\map;
 use Letid\Request\Database;
-class query_test extends \App\Page
+class query_test extends app\mapController
 {
     function query()
     {

@@ -1,7 +1,7 @@
 ```php
 <?php
-namespace App;
-class Application extends \Letid\Http\Request
+namespace app;
+class Application extends \letId\support\http
 {
     protected $page = array(
         'home'=>array(

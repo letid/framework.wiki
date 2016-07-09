@@ -1,8 +1,8 @@
 if the given array value is array, then the key is expected to a template file
 ```php
 <?php
-namespace App\Pages;
-class home extends \App\Page
+namespace app\map;
+class home extends mapController
 {
     public function __construct()
     {
@@ -61,7 +61,7 @@ class home extends \App\Page
     {
         return array(
             'home'=>array(
-                'home.loop'=>array(
+                'loop'=>array(
                     array(
                         'loop.one'=>'Loop One of One',
                         'loop.two'=>'Loop One of Two',
@@ -73,27 +73,6 @@ class home extends \App\Page
                     array(
                         'loop.one'=>'Loop Two of One',
                         'loop.two'=>'last',
-                    )
-                )
-            )
-        );
-    }
-    public function template_in_template_example()
-    {
-        return array(
-            'layout'=>array(
-                'page.content'=>$this->template(
-                    array(
-                        'home'=>array(
-                            'home.li'=>array(
-                                'home.li.one'=>'One of One',
-                                'home.li.two'=>'One of Two',
-                                'home.li.li'=>array(
-                                    'home.li.li.one'=>'Two of One',
-                                    'home.li.li.two'=>'Two of Two',
-                                )
-                            )
-                        )
                     )
                 )
             )

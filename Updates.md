@@ -1,3 +1,21 @@
+## :triangular_flag_on_post:1.0.7
+- Changed
+    - Core
+- Added
+    - validation
+    - mail
+    - response
+- Improved
+    - structure
+    - message
+    - html
+    - form
+    - database
+    - template
+
+>:date: 07.09.16.15.00
+>:pushpin: authorization, form, validation, mail & response are now extendable.
+
 ## :triangular_flag_on_post:1.0.6
 - Changed
     - Core
@@ -11,8 +29,7 @@
     - Environment
     - Template (skiped replacing js,css),
 
->:date: ?
-
+>:date: 30.06.16.11.17
 >:pushpin: Database & Form improved!
 
 ## :triangular_flag_on_post:1.0.5
@@ -27,7 +44,6 @@
     - Validate->protocal
 
 >:date: 05.06.16.11.06
-
 >:pushpin: Queries & Form improved!
 
 ## :triangular_flag_on_post:1.0.4
@@ -45,7 +61,6 @@
     - bugs fixed(error, warning)
 
 >:date: 29.05.01.09.16
-
 >:pushpin: Form feature and Database query are added!
 
 ## :triangular_flag_on_post:1.0.3
@@ -61,7 +76,6 @@
     - Menu
 
 >:date: 29.04.03.09.45
-
 >:pushpin: the first version with complete features
 
 ## :triangular_flag_on_post:1.0.2
@@ -75,7 +89,6 @@
     - setHeader
 
 >:date: 28.03.16.10.59
-
 >:pushpin: Db, Template, Menu and configuration structures are ok now to use in production.
 
 ## :triangular_flag_on_post:1.0.1
@@ -86,7 +99,6 @@
     - setHeader
 
 >:date: 01.03.16.11.02
-
 >:pushpin: Database, Html, Template, setHeader
 
 ## :triangular_flag_on_post:1.0.0
@@ -95,5 +107,4 @@
     - Template
 
 >:date: 29.02.16.08.59
-
 >:pushpin: Yes its ready to deploy, Database, Template and other Methods are working as expected...
