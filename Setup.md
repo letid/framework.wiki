@@ -1,23 +1,23 @@
-Once we done [initiating](Getting-started) our composer package, we need to [setup](Setup) and [configurate](Configuration) our application. In this *setup* we will learn *Letid* folders and file(Namespace) structure.
-Before we begin, we need 3 folders under our working directory..
+As we just finished up [initiating](Getting-started) our composer package, we now, need to [setup](Setup) and [configurate](Configuration) our application. In this *setup* we will learn *letId* folders and file(Namespace) structure.
+Before we begin, we need 3 folders under our working directory...
 
-1. Public (web directories/public)
-2. Applications (entire app/<appName>)
-3. Configuration (config/Route)
+1. [Public](#Public) (web directories/index)
+2. [Application]([#Application) (entire app/<appName>)
+3. [Configuration](#Configuration) (config/routeController)
 
 # Public
-Public directory contain our default PHP index file and other public accessible files such as favicon, robots, .htaccess. As it's received every HTTP requests, we will use PHP index file to connect our Applications Configuration. If we prefer other name than *public* there is not restriction for naming this folder.
+Public directory contain our default PHP index file and other public accessible files such as favicon, robots, .htaccess. As it's received every HTTP requests, we will use PHP index file to connect our Applications Configuration. If we prefer other name than *public* there is no restriction for naming this folder.
 
 *Preferable*: `public, www, root, html` etc...  
 *default*: `public`
 
-# Applications
-The *Applications* folder will holds all of our applications in this package.
+# Application
+The *Application* folder will holds all of our applications in this package.
 
 *Preferable*: `app, pro, root` etc...  
 *default*: `app`
 
-In order to change from the default *app*, we just need to add the following line in `config/Route.php` and replace $ADA value with desire name.
+In order to change from the default *app*, we just need to add the following line in `config/routeController.php` and replace $ADA value with desire name.
 
     protected $ADA = '../app/';
 

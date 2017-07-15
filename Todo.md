@@ -1,11 +1,15 @@
 #TODO
-[x] language menu
-[x] logs and hit counter
-[x] forgot password
-[x] reset password
-[x] form select, checkbox and radio button
-[x] form readonly, disabled visibilities
-[x] API
+
+- [x] language menu
+- [x] logs and hit counter
+- [x] forgot password
+- [x] reset password
+- [x] form select, checkbox and radio button
+- [x] form readonly, disabled visibilities
+- [x] API
+- [ ] On signin status deactivated message
+  - form->database->signin()
+
 Support
 - Extension
     - [x] verso
@@ -162,12 +166,3 @@ Support
 - [x] message for invalid database connection
 - [ ] None Class/Method exists
     - error message (disable InitiateError on live application)
-
-
-
-
-
-
-
-
-

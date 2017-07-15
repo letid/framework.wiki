@@ -1,3 +1,18 @@
+## :triangular_flag_on_post:1.0.8
+- Changed
+    - Core
+- Added
+    - configuration
+- Improved
+    - content
+    - directory
+    - responsive alert
+    - http
+    - route
+
+>:date: 07.10.16.17.20
+>:pushpin: configuration is now extendable and responsive alert speed up
+
 ## :triangular_flag_on_post:1.0.7
 - Changed
     - Core
