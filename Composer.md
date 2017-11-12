@@ -1,4 +1,4 @@
-# Updating dependencies
+# Working with Composer
 
 [downloadComposer]: http://getcomposer.org/download/
 [installerComposer]: https://getcomposer.org/installer
