@@ -2,6 +2,9 @@
 - [Getting started](Getting-started)
 - [Setup](Setup)
 - [Configuration](Configuration)
+
+---
+
 - [Working with Composer](Composer)
 
 ---
