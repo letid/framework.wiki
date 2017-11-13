@@ -1,4 +1,4 @@
-µYou probably wanted to skip *Getting started* as we focus on the basic initiation of Composer Package.
+You probably wanted to skip *Getting started* as we focus on the basic initiation of Composer Package.
 However, you may notice that `letid/framework` should be add and require in `composer.json`.
 
     ...
@@ -9,12 +9,11 @@ However, you may notice that `letid/framework` should be add and require in `com
 
 or for initiated Packages:
 
-    php composer.phar require --prefer-dist letid/framework
-    composer require --prefer-dist letid/framework 
+    php composer require --prefer-dist letid/framework
 
-## Let's start initiate 
+## Let's start initiate
 
-    composer init
+    php composer init
 
     Package name(vendor/Name): home/app
     Description: Application description  
@@ -27,10 +26,10 @@ or for initiated Packages:
     Search for a package: letid  
     Found 2 packages matching letid
 
-    [0] letid/lethil  
-    [1] letid/framework
+    [0] letid/framework
+    [1] letid/lethil  
 
-    Enter package # to add, or the complete package name if it is not listed: 1
+    Enter package # to add, or the complete package name if it is not listed: 0
     Would you like to define your dependencies (require) interactively [yes]: no
 
     {
@@ -57,7 +56,7 @@ That's it, we are done with basic initiation of our composer package! We have no
 ## Let's update Package
 We have just created the basic configuration for the Package. it's tell what our package is all about and what are the requirement. Now we just need to give a command line to download/update.
 
-    composer update
+    php composer update
 
 Again in our working directory, there is a folder called *vendor* was created. The *vendor* folder stored all our dependencies package and we may not need to backup or push this folder as we have sat our requirement in the configuration *composer.json*. Everytime we *composer update* composer will download all the dependencies if not downloaded. If downloaded and found a newer version it will automatically update to a newer version. This is the basic introduction of how *composer* can be flexible and convenient to our project as it's remove manual tasks such as dependencies install/update/remove.
 
