@@ -5,7 +5,6 @@ git clone git@github.com:letid/framework.git
 git clone git@github.com:letid/framework.wiki.git
 
 git commit -m "Update docs to wiki"
-
 git push origin master
 
 git add .
@@ -15,6 +14,13 @@ git push
 git add .
 git commit -a -m "Add new link"
 git push
+```
+
+```
+ssh-keygen -t rsa -b 4096 -C "name@gmail.com"
+eval $(ssh-agent -s)
+ssh-add ~/.ssh/id_rsa
+clip < ~/.ssh/id_rsa.pub
 ```
 
 # Example
