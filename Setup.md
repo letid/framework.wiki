@@ -17,21 +17,27 @@ The *Application* folder will holds all of our applications in this package.
 *Preferable*: `app, pro, root` etc...  
 *default*: `app`
 
-In order to change from the default *app*, we just need to add the following line in `config/routeController.php` and replace $ADA value with desire name.
+In order to change from the default *app*, we just need to add the following lines in `composer.json` and replace `app` with desire name. Its a namespace for the applications, as well as *Application* root
 
-    protected $ADA = '../app/';
+    ...
+    "autoload": {
+        "psr-4": {
+            "app": "config/"
+        }
+    }
+    ...
 
 # Configuration
-The *Configuration* folder has one file `Route.php` that hold the Core configuration for `$host, $dir, $config, ANS, ADR`
+The *config* folder has one file `routeController.php` that hold the Core configuration for `$application, $rewrite, $setting, $directory, $configuration`
 
-If we prefer other name than *config* there is not restriction for naming this folder. It's also possible that `Route.php` can be placed in our *Public* directory, however *Public* directory is not safe place for sensitive information.
+If we prefer other name than *config* there is not restriction for naming this folder. It's also possible that `routeController.php` can be placed in our *Public* directory, however *Public* directory is not safe place for sensitive information.
 
 *Preferable*: `config, host, common, shared, core` etc...  
 *default*: `config`
 
 Application (folder) => hostname (regex without slashs)
 
-    protected $host = array(
+    protected $application = array(
         'localhost'=>"localhost",
         'example'=>array(
             "example.com",".example.com",".example."
@@ -39,13 +45,14 @@ Application (folder) => hostname (regex without slashs)
         'storage-example'=>"storage.example"
     );
 
-    protected $dir = array(
+    protected $directory = array(
         'template'=>'template'
         'language'=>'language'
     );
 
-    protected $config = array(
-        'language_default'=>'en'
+    protected $configuration = array(
+        'language_default'=>'en',
+        'ANS'=>__NAMESPACE__
     );
 
 the Application's Namespace.
