@@ -1,11 +1,18 @@
 # letId PHP framework!
+[downloadComposer]: http://getcomposer.org/download/
+[installerComposer]: https://getcomposer.org/installer
+[packageComposer]: https://packagist.org
+[getComposer]: https://getcomposer.org
+[packagist]: https://packagist.org
+[Wiki]: Home
+[license]: ../blob/master/LICENSE
 
-letId is a simple oriented PHP framework and flexible configuration that allow developer to deploy multiply applications simultaneously. Yes, it's PHP Composer based application, and using packages are up-to-you! letId has a very minimum requirement and aim to provided as light as possible.
+letId is a simple oriented PHP framework and flexible configuration that allow developer to deploy multiply applications simultaneously. Yes, it's PHP Composer based application, and using packages are up-to-you! letId has a very minimum requirement and aim to provided as light as possible. [Working with composer](Composer)!
 
 ## Composer
-The preferred way to install letId is through [PHP Composer][getcomposer]. Require `letid/framework` by doing one of the following:
+The preferred way to install letId is through [PHP Composer][getComposer]. Require `letid/framework` by doing one of the following:
 
-    php composer.phar require --prefer-dist letid/framework
+    php composer require --prefer-dist letid/framework
 
 or add require section in your composer.json.
 
@@ -35,8 +42,3 @@ or add require section in your composer.json.
 
 ## License
 For [MIT License][license] information.
-
-[Wiki]: Home
-[getcomposer]: http://getcomposer.org/download/
-[packagist]: https://packagist.org
-[license]: ../blob/master/LICENSE
