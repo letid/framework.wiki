@@ -30,18 +30,25 @@ Delete `composer-setup.php` because we don't need anymore..
 php -r "unlink('composer-setup.php');"
 ```
 
-Now, generate autoload and update packages...
+Now, generate autoload and update packages using one of the following:
 ```
 php composer update
 php composer.phar update
 composer update
 ```
 
-If autoload dump/update require? 
+Autoload dump/update using one of the following:
 ```
 php composer dump-autoload -o
 php composer.phar dump-autoload -o
 composer dump-autoload -o
+```
+
+Creating project using one of the following:
+```
+php composer init
+php composer.phar init
+composer init
 ```
 
 ## Other
