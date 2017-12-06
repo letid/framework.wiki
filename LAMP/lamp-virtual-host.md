@@ -71,4 +71,143 @@ letId: /etc/apache2/site-available/letId.conf
 </VirtualHost>
 ```
 
+letId: live
+----------
+```xml
+<VirtualHost *:80>
+  ServerName lethil.me
+  DocumentRoot /home/khensolomon/server/letId/public
+  ServerAlias www.myordbok.com
+  ServerAlias www.zaideih.com
+  ServerAlias www.nahnuai.com
+  ServerAlias zomi.today
+  ServerAlias *.lethil.me
+  <Directory /home/khensolomon/server/letId/>
+    Options Indexes FollowSymLinks
+    # Options Indexes FollowSymLinks Includes ExecCGI
+    AllowOverride All
+    Require all granted
+    # Allow from all
+
+    <IfModule mod_rewrite.c>
+      <IfModule mod_negotiation.c>
+          Options Indexes MultiViews FollowSymLinks
+      </IfModule>
+      RewriteEngine On
+      RewriteBase /
+      RewriteRule ^index\.php$ - [L]
+      RewriteCond %{REQUEST_FILENAME} !-f
+      RewriteCond %{REQUEST_FILENAME} !-d
+      RewriteRule . /index.php [L]
+    </IfModule>
+  </Directory>
+  ErrorLog ${APACHE_LOG_DIR}/error.log
+  CustomLog ${APACHE_LOG_DIR}/access.log combined
+</VirtualHost>
+
+<VirtualHost *:80>
+  ServerName myordbok.com
+  Redirect permanent / http://www.myordbok.com/
+</VirtualHost>
+<VirtualHost *:80>
+  ServerName zaideih.com
+  Redirect permanent / http://www.zaideih.com/
+</VirtualHost>
+<VirtualHost *:80>
+  ServerName nahnuai.com
+  Redirect permanent / http://www.nahnuai.com/
+</VirtualHost>
+<VirtualHost *:80>
+  ServerName www.zomi.today
+  Redirect permanent / http://zomi.today/
+</VirtualHost>
+
+```
+
+
+
+
+
+
+letid: Orginal(zotune)
+--------
+```xml
+<VirtualHost *:80>
+  #ServerName lethil.me
+  ServerAdmin khensolomon@lethil.me
+  DocumentRoot /var/www/html
+
+  ErrorLog ${APACHE_LOG_DIR}/error.log
+  CustomLog ${APACHE_LOG_DIR}/access.log combined
+  <directory />
+    <IfModule mod_rewrite.c>
+        Options +FollowSymlinks -MultiViews
+        RewriteEngine On
+    </IfModule>
+    <IfModule mod_rewrite.c>
+      # Redirect Trailing Slashes If Not A Folder...
+      #RewriteCond %{REQUEST_FILENAME} !-d
+      #RewriteRule ^(.*)/$ /$1 [L,R=301]
+
+      # Handle Front Controller...
+      RewriteCond %{REQUEST_FILENAME} !-d
+      RewriteCond %{REQUEST_FILENAME} !-f
+      RewriteRule ^ index.php [L]
+
+      # On live if (HTTP_HOST) not contain (www)
+      #RewriteCond %{HTTP_HOST} !^www\. [NC]
+      #RewriteCond %{HTTP_HOST} !\.([a-z-]+\.[a-z]{2,6})$ [NC]
+      #RewriteRule ^ http://www.%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+      #RewriteRule ^([^\.]+)$ index.php [L]
+
+      # Just enable one of (Basic Or Advance)
+
+      # Basic
+          #RewriteCond %{THE_REQUEST} ^GET\ /pro/
+          #RewriteCond %{HTTP_HOST} ^(?:www\.)?(.+)$
+          #RewriteRule ^pro/(.*)$ /project/%1/$1 [L]
+
+      # Advance, based on Subdomain Name
+          #RewriteCond %{THE_REQUEST} ^GET\ /pro
+          #RewriteCond %{HTTP_HOST} !^www
+          #RewriteCond %{HTTP_HOST} ^([^\.]+)\.([^\.]+)\.([^\.]+)$
+          #RewriteRule ^pro/(.*)$ /var/www/html/project/%1/$1 [L]
+          #RewriteCond %{HTTP_HOST} ^(?:www\.)?([^\.]+)\.([^\.]+)$
+          #RewriteRule ^pro/(.*)$ /var/www/html/project/%1/$1 [L]
+    </IfModule>
+  </directory>
+  <directory /pro/>
+    <IfModule mod_rewrite.c>
+      #RewriteCond %{HTTPS} !=on
+      #RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+      #RewriteRule ^ http://%1%{REQUEST_URI} [R=301,L]
+
+      #RewriteCond %{THE_REQUEST} ^GET\ /pro/
+      RewriteCond %{HTTP_HOST} !^www
+      RewriteCond %{HTTP_HOST} ^([^\.]+)\.([^\.]+)\.([^\.]+)$
+      RewriteRule ^pro/(.*)$ /project/%1%/$1 [L]
+    </IfModule>
+  </directory>
+</VirtualHost>
+
+<VirtualHost *:80>
+  ServerName myordbok.com
+  Redirect permanent / http://www.myordbok.com/
+</VirtualHost>
+<VirtualHost *:80>
+  ServerName zaideih.com
+  Redirect permanent / http://www.zaideih.com/
+</VirtualHost>
+<VirtualHost *:80>
+  ServerName nahnuai.com
+  Redirect permanent / http://www.nahnuai.com/
+</VirtualHost>
+
+<VirtualHost *:80>
+  ServerName www.zomi.today
+  Redirect permanent / http://zomi.today/
+</VirtualHost>
+
+```
+
 
