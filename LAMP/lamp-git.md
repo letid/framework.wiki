@@ -28,9 +28,3 @@ $ git push origin master
 
 # clone
 $ git clone https://github.com/userName/repositoryName
-```
-
-
-2b2e2799c004cbe95977662b42d331ea35ab49f9
-
-34459e42d2e4544548fbe376465d112c

@@ -14,6 +14,7 @@ $ sudo phpenmod mbstring
 
 $ sudo systemctl restart apache2
 
+export PATH=$PATH:/usr/local/mysql/bin
 ```
 docs
 -----

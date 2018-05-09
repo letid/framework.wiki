@@ -124,6 +124,7 @@ Support
 - Method
     - [x] `->menu()`
         - Child active needs to improve..
+        - wrapping
 
 ## Authorization
 `$this->authorization()`
@@ -132,18 +133,18 @@ Support
         - but need to improved
 
 ## :dizzy: $this
-- [x] => __construct
-- [ ] => home
-- [x] => __set
-- [x] => __get
-- [x] => __call
-- [ ] => configuration
-- [ ] => content
-- [ ] => language
-- [ ] => array_sentence
-- [ ] => array_key_join_value
-- [ ] => error_get_last
-- [ ] => template
+  - [x] = __construct
+  - [ ] => home
+  - [x] => __set
+  - [x] => __get
+  - [x] => __call
+  - [ ] => configuration
+  - [ ] => content
+  - [ ] => language
+  - [ ] => array_sentence
+  - [ ] => array_key_join_value
+  - [ ] => error_get_last
+  - [ ] => template
 
 ## :dizzy: Service
 - [x] => Config

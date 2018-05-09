@@ -1,20 +1,65 @@
-`$this->menu();`
+Extend: `versoController.php`
 ```php
 <?php
-namespace app\map;
-class home extends app\mapController
+namespace app
 {
+  class versoController extends \letId\request\verso
+  {
+    protected $requestWrap = array();
+    static function menu($Id=array())
+    {
+      return new self($Id);
+    }
+  }
+}
+```
+
+Extend: `verseController.php`
+```php
+<?php
+namespace app
+{
+  class verseController extends \letId\request\verse
+  {
+  }
+}
+```
+
+```php
+<?php
+namespace app\map
+{
+  use app;
+  class home extends mapController
+  {
     public function __construct()
     {
-        /*
-        constructor
-        */
+    }
+    public function classConcluded()
+    {
+      // request All verso (route)
+      app\versoController::menu()->request();
+      // request by Type
+      app\versoController::menu()->requestOne('nameType');
+      app\versoController::menu(
+        array(
+          'menu'=>'ol',
+          'class'=>'MyOrdbok',
+          'attr'=>array(),
+          'list'=>'li',
+          'activeClass'=>'active',
+          'type'=>'dictionary'
+        )
+      )->requestOne('nameType');
+      // request All verse (lang)
+      app\verseController::menu()->request();
     }
     public function home()
     {
-        $this->menu();
     }
+  }
 }
+
 ```
 ## Option
     $this->menu(

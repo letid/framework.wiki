@@ -42,7 +42,6 @@ letId: /etc/apache2/site-available/letId.conf
     AllowOverride All
     Require all granted
     Allow from all
-
     <IfModule mod_rewrite.c>
       <IfModule mod_negotiation.c>
           Options Indexes MultiViews FollowSymLinks
@@ -73,22 +72,25 @@ letId: /etc/apache2/site-available/letId.conf
 
 letId: live
 ----------
+a2ensite letId.conf
+
 ```xml
 <VirtualHost *:80>
   ServerName lethil.me
+  ServerAdmin khensolomon@lethil.me
   DocumentRoot /home/khensolomon/server/letId/public
+  DocumentRoot /var/www/letId/public
   ServerAlias www.myordbok.com
   ServerAlias www.zaideih.com
   ServerAlias www.nahnuai.com
   ServerAlias zomi.today
   ServerAlias *.lethil.me
-  <Directory /home/khensolomon/server/letId/>
+  <Directory /var/www/>
     Options Indexes FollowSymLinks
     # Options Indexes FollowSymLinks Includes ExecCGI
     AllowOverride All
     Require all granted
     # Allow from all
-
     <IfModule mod_rewrite.c>
       <IfModule mod_negotiation.c>
           Options Indexes MultiViews FollowSymLinks
@@ -104,7 +106,10 @@ letId: live
   ErrorLog ${APACHE_LOG_DIR}/error.log
   CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost>
-
+<VirtualHost *:80>
+  ServerName www.lethil.me
+  Redirect permanent / http://lethil.me/
+</VirtualHost>
 <VirtualHost *:80>
   ServerName myordbok.com
   Redirect permanent / http://www.myordbok.com/
@@ -208,6 +213,84 @@ letid: Orginal(zotune)
   Redirect permanent / http://zomi.today/
 </VirtualHost>
 
+
+<VirtualHost *:80>
+  ServerName zaideih.local
+  ServerAdmin khensolomon@lethil.me
+  DocumentRoot /home/khensolomon/server/zaideih
+
+  <Directory /home/khensolomon/server/zaideih/>
+    Options Indexes FollowSymLinks
+    # Options Indexes FollowSymLinks Includes ExecCGI
+    AllowOverride All
+    Require all granted
+    # Allow from all
+    <IfModule mod_rewrite.c>
+      <IfModule mod_negotiation.c>
+          Options Indexes MultiViews FollowSymLinks
+      </IfModule>
+      RewriteEngine On
+      RewriteBase /
+      RewriteRule ^index\.php$ - [L]
+      RewriteCond %{REQUEST_FILENAME} !-f
+      RewriteCond %{REQUEST_FILENAME} !-d
+      RewriteRule . /index.php [L]
+    </IfModule>
+  </Directory>
+
+  <directory /pro/>
+    <IfModule mod_rewrite.c>
+      RewriteCond %{HTTP_HOST} !^www
+      RewriteCond %{HTTP_HOST} ^([^\.]+)\.([^\.]+)\.([^\.]+)$
+      RewriteRule ^pro/(.*)$ /project/%1%/$1 [L]
+    </IfModule>
+  </directory>
+  ErrorLog ${APACHE_LOG_DIR}/error.log
+  CustomLog ${APACHE_LOG_DIR}/access.log combined
+</VirtualHost>
+
+<VirtualHost *:80>
+  ServerName zaideih.com
+  ServerAdmin khensolomon@lethil.me
+  ServerAlias www.zaideih.com
+  DocumentRoot /var/www/zaideih
+
+  <Directory />
+    # Options Indexes FollowSymLinks
+    Options Indexes FollowSymLinks Includes ExecCGI
+    AllowOverride All
+    Require all granted
+    Allow from all
+    <IfModule mod_rewrite.c>
+      <IfModule mod_negotiation.c>
+          Options Indexes MultiViews FollowSymLinks
+      </IfModule>
+      RewriteEngine On
+      RewriteBase /
+      RewriteRule ^index\.php$ - [L]
+      RewriteCond %{REQUEST_FILENAME} !-f
+      RewriteCond %{REQUEST_FILENAME} !-d
+      RewriteRule . /index.php [L]
+    </IfModule>
+  </Directory>
+
+  <directory /pro/>
+    <IfModule mod_rewrite.c>
+      RewriteCond %{HTTP_HOST} !^www
+      RewriteCond %{HTTP_HOST} ^([^\.]+)\.([^\.]+)\.([^\.]+)$
+      RewriteRule ^pro/(.*)$ /project/%1%/$1 [L]
+    </IfModule>
+  </directory>
+  ErrorLog ${APACHE_LOG_DIR}/error.log
+  CustomLog ${APACHE_LOG_DIR}/access.log combined
+</VirtualHost>
+<VirtualHost *:80>
+  ServerName zaideih.com
+  Redirect permanent / http://www.zaideih.com/
+</VirtualHost>
 ```
+
+
+
 
 

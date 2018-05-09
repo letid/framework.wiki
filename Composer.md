@@ -51,6 +51,12 @@ php composer.phar init
 composer init
 ```
 
+```php
+<?php
+php -r '$f=json_decode(file_get_contents($argv[1]), true);$f["autoload"]["psr-4"][$argv[2]] = $argv[3]; file_put_contents($argv[1], json_encode($f, 448)."\n");' composer.json app\\ config/
+
+```
+
 ## Other
 ```
 curl -s http://getcomposer.org/installer | php

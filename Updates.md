@@ -1,3 +1,32 @@
+## :triangular_flag_on_post:1.2.0
+- Changed
+    - Core
+    - verso
+    - verse
+    - authentication
+- Added
+    - Menu Wrapping
+    - arrays {key_rename}
+    - template {strip_tags, preg_match, resourceMinify}
+- Improved
+    - arrays
+    - template (recursive,filter)
+    - content
+    - language
+    - database
+
+## :triangular_flag_on_post:1.0.9
+- Changed
+    - Core
+- Added
+    - configuration
+- Improved
+    - content
+    - directory
+    - responsive alert
+    - http
+    - route
+
 ## :triangular_flag_on_post:1.0.8
 - Changed
     - Core

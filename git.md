@@ -16,11 +16,13 @@ git commit -a -m "Add new link"
 git push
 ```
 
+## Solution to Permission Denied (Public Key) Error
 ```
 ssh-keygen -t rsa -b 4096 -C "name@gmail.com"
 eval $(ssh-agent -s)
 ssh-add ~/.ssh/id_rsa
 clip < ~/.ssh/id_rsa.pub
+cat ~/.ssh/id_rsa.pub
 ```
 
 # Example
